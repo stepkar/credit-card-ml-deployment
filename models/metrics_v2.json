@@ -1,0 +1,9 @@
+{
+  "version": "v2",
+  "f1": 0.4651,
+  "precision": 0.6611,
+  "recall": 0.3587,
+  "roc_auc": 0.7778,
+  "train_size": 24000,
+  "test_size": 6000
+}
