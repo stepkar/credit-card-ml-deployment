@@ -41,10 +41,10 @@
 ├── start.sh                #запуск одной кнопкой - обучение+сборка контейнеров+прогон тестов
 └── requirements.txt
 
-
+6 directories, 21 files
 ```
 
-## данные
+## Данные
 
 UCI Credit Card Default Dataset, 30 000 клиентов, 23 признака. таргет - default.payment.next.month.
 
@@ -52,12 +52,12 @@ UCI Credit Card Default Dataset, 30 000 клиентов, 23 признака. �
 
 (датасет необходимо положить в data/UCI_Credit_Card.csv)
 
-## быстрый старт
+## Быстрый старт
 обучение, докер, пайтесты:
 ```bash
 ./start.sh
 ```
-## ручной запуск
+## Ручной запуск
 
 ### окружение
 
