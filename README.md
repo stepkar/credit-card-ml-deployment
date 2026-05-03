@@ -3,6 +3,8 @@
 
 [ARCHITECTURE.md](ARCHITECTURE.md) | [ab_test_plan.md](ab_test_plan.md)
 
+Docker repo: https://hub.docker.com/r/k0ba/credit-card-ml
+
 ## Цель
 обернуть бинарную классификацию default.payment.next.month в REST-сервис, который умеет:
 - отдавать /health для проверки живости
@@ -93,6 +95,10 @@ pytest tests/ -q
 curl -s http://localhost:5001/healthz
 ```
 
+### Запрос в постмане:
+![postman predict](docs/postman_predict.png)
+
+
 ```json
 {
   "status": "healthy",
@@ -134,10 +140,10 @@ prediction: 0 - не дефолт, 1 - дефолт. probability - уверен�
 
 ### коды ответов
   200 - OK  
-  400 - кривой JSON или не хватает признаков  
+  400 - кривой JSON или не хватает признаков (вернутся списком каких не хватает) 
   404  - запрошенная версия не загружена  
   503 - модели не обучены  
-  500 - что-то явно не так)  
+  500 - Аларм!!! Что-то явно не так)  
 
 ## Docker
 ### сборка и запуск

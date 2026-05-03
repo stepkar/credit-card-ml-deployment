@@ -16,8 +16,6 @@ env/
 htmlcov/
 *.log
 logs/
-models/*.pkl
-models/*.joblib
 !models/.gitkeep
 data/
 *.pdf
